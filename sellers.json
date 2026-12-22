@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Анна",
+    "department": "Продажи",
+    "experience": 6
+  },
+  {
+    "name": "Иван",
+    "department": "Касса",
+    "experience": 3
+  }
+]
